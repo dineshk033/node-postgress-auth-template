@@ -1,0 +1,2 @@
+2025-09-13T17:29:07.143Z [INFO]: GET /api/auth/me 200
+2025-09-13T17:29:17.206Z [WARN]: GET /api/auth/me 401
